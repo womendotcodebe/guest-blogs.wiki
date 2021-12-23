@@ -1,0 +1,1 @@
+In this wiki you'll find all the necessary information regarding how to write a proper guest post for the women.code(be) communigy blog
