@@ -20,4 +20,4 @@ To credit your guest post an author profile is created. If you already have post
 If you have an idea and it doesn't really fit any of the listed content types, check with us first.
 
 
-Ready to start submit a guestpost? Check out our [howto format](/How-to-format-a-guest-post) or [howto submit](/How-to-submit-a-guest-post) guide next
+Ready to start submit a guestpost? Check out our [howto format](/wiki/How-to-format-a-guest-post) or [howto submit](/wiki/How-to-submit-a-guest-post) guide next
