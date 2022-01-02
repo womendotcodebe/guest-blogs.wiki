@@ -1,5 +1,20 @@
 We use traditional markdown with a couple of extras. If you're not familiar with Markdown yet, it's best to start here: [Markdown Cheat sheet](https://www.markdownguide.org/cheat-sheet/)
 
+You can use your code-editor for writing markdown (such as VSCode, SublimeText, Atom...) or use a markdown-only editor. 
+We've listed a few to help you on your way:
+
+**FREE ONLINE EDITORS**
+- [Dillinger](https://dillinger.io/)
+- [Stackedit](https://stackEdit.io/)
+
+
+**FREE DOWNLOADABLE EDITORS**
+- [MacDown](https://macdown.uranusjr.com/) (macOS)
+- [GhostWriter](https://wereturtle.github.io/ghostwriter/) (Windows, macOS, Linux)
+- [Remarkable](https://remarkableapp.github.io/index.html) (Windows, Linux)
+
+---
+
 ## YAML Front Matter
 Every blogpost has to start with a section of front matter in order to be parsed properly.
 In this section of front matter you fill in a set of variables such as the title, date and so on...
