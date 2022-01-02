@@ -1,4 +1,4 @@
-To submit a post you need to be familiar with Git and GitHub. (If you have no experiennce with this, we'll gladly help you on your way, just [reach out to us](hello@womendotcode.be).)
+To submit a post you need to be familiar with Git and GitHub. (If you have no experiennce with this, we'll gladly help you on your way, just [reach out to us](mailto:hello@womendotcode.be).)
 
 1. Fork the repository and clone it locally.
 2. Connect your local to the original “upstream” repository by adding it as a remote.
